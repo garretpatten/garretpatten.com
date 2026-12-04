@@ -10,15 +10,21 @@ import { test, expect, settle } from "./setup.js";
  */
 
 test.describe("static routes", () => {
-  for (const { path, heading, label } of [
-    { path: "/", heading: "Garret Patten", label: "home" },
-    { path: "/about", heading: "About", label: "about" },
-    { path: "/resume", heading: "Resume", label: "resume" },
-    { path: "/projects", heading: "Projects", label: "projects" },
+  for (const { path, heading, label, title } of [
+    { path: "/", heading: "Garret Patten", label: "home", title: "Home" },
+    { path: "/about", heading: "About", label: "about", title: "About" },
+    { path: "/resume", heading: "Resume", label: "resume", title: "Resume" },
+    {
+      path: "/projects",
+      heading: "Projects",
+      label: "projects",
+      title: "Projects",
+    },
     {
       path: "/contributions",
       heading: "Open Source Contributions",
       label: "open-source",
+      title: "Open Source Contributions",
     },
   ]) {
     test(`${label} page has no axe violations`, async ({ page }) => {
@@ -28,6 +34,9 @@ test.describe("static routes", () => {
         exact: true,
       });
       await expect(headingLocator).toBeVisible();
+      await expect(page.locator('[aria-live="polite"]')).toContainText(
+        `${title} page loaded`,
+      );
       await settle(page);
       await page.assertAxeClean(`route:${label}`);
     });
@@ -42,6 +51,8 @@ test.describe("interactive states", () => {
     await menuToggle.click();
     const menu = page.getByRole("dialog", { name: "Mobile navigation" });
     await expect(menu).toBeVisible();
+    // Content behind the modal dialog stays inert while the menu is open.
+    await expect(page.locator("#main-content")).toHaveAttribute("inert");
     await settle(page);
     await page.assertAxeClean("mobile-menu:open");
   });
@@ -67,6 +78,9 @@ test.describe("interactive states", () => {
     const aboutLink = page.getByRole("link", { name: "About" }).first();
     await aboutLink.click();
     await expect(page).toHaveURL(/\/about$/);
+    await expect(page.locator('[aria-live="polite"]')).toContainText(
+      "About page loaded",
+    );
 
     if (isMobile) {
       // The menu (and its links) unmounts; focus lands on the persistent

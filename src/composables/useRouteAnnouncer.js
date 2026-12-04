@@ -11,9 +11,17 @@ export function useRouteAnnouncer() {
   const announcement = ref("");
 
   watch(
-    () => route.fullPath,
-    () => {
-      const pageTitle = route.meta?.title ?? route.name ?? "Page";
+    () => route.meta?.title ?? route.name,
+    (pageTitle) => {
+      // The immediate tick fires before the router resolves its first
+      // navigation, when `name` and `meta` are still undefined
+      // (START_LOCATION). Skip that tick and announce once a real route
+      // identity resolves: landing on `/` must say "Home page loaded",
+      // not "Page page loaded".
+      if (pageTitle === undefined) {
+        return;
+      }
+
       document.title =
         route.path === "/" ? "Garret Patten" : `${pageTitle} — Garret Patten`;
       announcement.value = `${pageTitle} page loaded`;

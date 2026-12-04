@@ -3,8 +3,9 @@ import { defineConfig, devices } from "@playwright/test";
 /**
  * Accessibility audit config.
  *
- * Boots `npm run preview` (production build) and runs axe-core against every
- * route on desktop and mobile viewports via a11y/audit.spec.js.
+ * Builds the production bundle first and boots `npm run preview`, so running
+ * the audit standalone never audits a stale `dist/`. axe-core then runs
+ * against every route on desktop and mobile viewports via a11y/audit.spec.js.
  */
 export default defineConfig({
   testDir: "./a11y",
@@ -21,7 +22,7 @@ export default defineConfig({
   webServer: process.env.A11Y_BASE_URL
     ? undefined
     : {
-        command: "npm run preview -- --port 4173 --strictPort",
+        command: "npm run build && npm run preview -- --port 4173 --strictPort",
         url: "http://localhost:4173",
         reuseExistingServer: !process.env.CI,
         timeout: 120_000,

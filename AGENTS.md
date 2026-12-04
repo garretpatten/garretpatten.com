@@ -42,13 +42,13 @@ npm run preview           # preview production build
 npm run test:unit         # Vitest unit tests (run once)
 npm run test:unit:watch   # Vitest unit tests (watch mode)
 npm run test:unit:coverage  # Vitest unit tests with V8 coverage report
-npm run test:a11y         # axe-core accessibility audit (Playwright; see a11y/)
+npm run test:a11y         # build + axe-core accessibility audit (Playwright; see a11y/)
 npm run lint              # ESLint (flat config incl. vue & vuejs-accessibility)
 ```
 
-`npm run test:unit` runs the Vitest suite (colocated under `src/**/__tests__/`), covering the router, components (Header incl. mobile-nav `aria-*`, Footer, ProjectCard, SocialLinks, TimelineItem), and per-route view smoke tests. Component tests mount with `@vue/test-utils` in a jsdom environment (see `vitest.config.js`; shared setup in `src/test-setup.js`). A GitHub Actions workflow (`.github/workflows/unit-tests.yaml`) gates PRs and pushes to master on the unit tests; a **required status check** (Settings → Branches → branch protection → require status checks → _Unit Tests / Vitest unit tests_).
+`npm run test:unit` runs the Vitest suite (colocated under `src/**/__tests__/`), covering the router, the App shell (route announcer, title sync, mobile-menu `inert` coordination), components (Header incl. mobile-nav `aria-*` and social links, Footer, ProjectCard, ContributionCard, TimelineItem), and per-route view smoke tests. Component tests mount with `@vue/test-utils` in a jsdom environment (see `vitest.config.js`; shared setup in `src/test-setup.js`). Coverage thresholds (85/80/85/85) are enforced by `npm run test:unit:coverage`, which the CI unit job runs. A GitHub Actions workflow (`.github/workflows/unit-tests.yaml`) gates PRs and pushes to master on the unit tests; a **required status check** (Settings → Branches → branch protection → require status checks → _Unit Tests / Vitest unit tests_).
 
-`npm run test:a11y` verifies the production build in Chromium (desktop + mobile) with axe-core across all routes and interactive states (mobile menu), plus navigation focus regression checks. A GitHub Actions workflow (`.github/workflows/a11y-audit.yaml`) runs the same audit on PRs, pushes to main, and weekly. Verify visual changes manually in the browser after `npm run dev` or `npm run preview`.
+`npm run test:a11y` builds the production bundle and verifies it in Chromium (desktop + mobile) with axe-core across all routes and interactive states (mobile menu), plus navigation focus regression checks and route-announcer assertions. A GitHub Actions workflow (`.github/workflows/a11y-audit.yaml`) runs the same audit on PRs, pushes to master, and weekly. Verify visual changes manually in the browser after `npm run dev` or `npm run preview`.
 
 ## Project layout
 
