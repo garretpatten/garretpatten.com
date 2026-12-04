@@ -19,7 +19,7 @@ npm run test:a11y  # axe-core accessibility audit (Playwright)
 
 ## Stack
 
-- Vue 3 (Composition API), Vue Router, Pinia
+- Vue 3 (Composition API), Vue Router
 - Vite
 - Tailwind CSS
 - Google Fonts: Inter (body), Lato (headings), JetBrains Mono (code)
@@ -31,7 +31,6 @@ src/
 ├── components/    # Header, Footer, ProjectCard, TimelineItem
 ├── views/         # LandingView, AboutView, ResumeView, ProjectsView, ContributionsView
 ├── router/        # Route definitions
-├── stores/        # Theme store (dark mode)
 ├── assets/css/    # Global styles
 ├── App.vue
 └── main.js
@@ -50,4 +49,4 @@ keyboard path into main content.
 
 ## License
 
-All rights reserved.
+MIT — see [LICENSE](./LICENSE).

@@ -18,6 +18,12 @@ export default defineConfig({
       provider: "v8",
       include: ["src/**"],
       exclude: ["src/main.js", "src/assets/**"],
+      thresholds: {
+        statements: 85,
+        branches: 80,
+        functions: 85,
+        lines: 85,
+      },
     },
   },
 });
