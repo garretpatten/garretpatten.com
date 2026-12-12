@@ -40,7 +40,7 @@ const projects = [
   {
     name: "Dotfiles",
     description:
-      "My personal dotfiles for Arch Linux, macOS, and Ubuntu; this repository serves as a submodule for the setup scripts repositories.",
+      "Personal, portable developer environment: shell, terminal, editor, and OpenCode agent configs — skills and scheduled automations included — symlinked from a standalone clone at ~/Projects/dotfiles, provisioned by the *-setup-scripts repositories.",
     github: "https://github.com/garretpatten/dotfiles",
     language: "Lua",
   },
@@ -77,7 +77,7 @@ const projects = [
   {
     name: "macOS Setup Scripts",
     description:
-      "Bash automation for macOS: Homebrew package installs, macOS defaults, shell/terminal configuration, and optional dotfiles—modular install and config workflows with GitHub Actions CI.",
+      "Bash automation to provision a development-ready Mac: Homebrew installs, macOS defaults, shell/terminal setup, and optional dotfiles—with separate install and config workflows and GitHub Actions CI.",
     github: "https://github.com/garretpatten/macOS-setup-scripts",
     language: "Shell",
   },
@@ -107,7 +107,7 @@ const projects = [
   {
     name: "Ubuntu Setup Scripts",
     description:
-      "Bash automation for Ubuntu: APT package installs, GNOME defaults, shell/terminal configuration, and optional dotfiles—modular install and config workflows with GitHub Actions CI.",
+      "Bash automation to provision a development-ready Ubuntu desktop or home server: Apt installs, Ubuntu defaults, shell/terminal setup, dotfiles, and server extras (systemd timers, backups, Files Sync, OpenCode service)—with GitHub Actions CI.",
     github: "https://github.com/garretpatten/ubuntu-setup-scripts",
     language: "Shell",
   },
