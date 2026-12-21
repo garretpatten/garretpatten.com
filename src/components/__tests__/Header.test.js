@@ -127,7 +127,7 @@ describe("Header", () => {
   it("renders social links with descriptive aria labels", async () => {
     const wrapper = await renderHeader();
 
-    for (const label of ["GitHub", "LinkedIn"]) {
+    for (const label of ["GitHub", "LinkedIn", "X"]) {
       const link = wrapper.find(`a[aria-label="${label} (opens in new tab)"]`);
       expect(link.exists()).toBe(true);
       expect(link.attributes("target")).toBe("_blank");
