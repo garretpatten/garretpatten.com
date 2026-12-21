@@ -27,49 +27,49 @@ const projects = [
     name: "Backup Manager",
     description:
       "TypeScript backup tooling: GitHub repository archives, GitLab mirrors, Notion and Obsidian exports, browser bookmarks, and Google service exports, run individually or through one orchestrator.",
-    github: "https://github.com/garretpatten/backup-manager",
+    github: "https://github.com/excubatio/backup-manager",
     language: "TypeScript",
   },
   {
     name: "Codeowners Enforcer",
     description:
       "A TypeScript GitHub Action that blocks pull requests unless every changed file has an effective owner in .github/CODEOWNERS, making code reviews auditable and accountable.",
-    github: "https://github.com/garretpatten/codeowners-enforcer",
+    github: "https://github.com/excubatio/codeowners-enforcer",
     language: "TypeScript",
   },
   {
     name: "Dotfiles",
     description:
       "Personal, portable developer environment: shell, terminal, editor, and OpenCode agent configs — skills and scheduled automations included — symlinked from a standalone clone at ~/Projects/dotfiles, provisioned by the *-setup-scripts repositories.",
-    github: "https://github.com/garretpatten/dotfiles",
+    github: "https://github.com/excubatio/dotfiles",
     language: "Lua",
   },
   {
     name: "finandnance.com",
     description:
       "Source for finandnance.com — Vue 3 portfolio SPA with Vite, Tailwind CSS, Vue Router, and Pinia. Deployed on Cloudflare Pages.",
-    github: "https://github.com/garretpatten/finandnance.com",
+    github: "https://github.com/excubatio/finandnance.com",
     language: "Vue",
   },
   {
     name: "garretpatten.com",
     description:
       "Source for garretpatten.com — Vue 3 portfolio SPA with Vite, Tailwind CSS, Vue Router, and Pinia. Deployed on Cloudflare Pages.",
-    github: "https://github.com/garretpatten/garretpatten.com",
+    github: "https://github.com/excubatio/garretpatten.com",
     language: "Vue",
   },
   {
     name: "GitHub Standards",
     description:
       "Canonical source of truth for Garret Patten's GitHub repository standards.",
-    github: "https://github.com/garretpatten/github-standards",
+    github: "https://github.com/excubatio/github-standards",
     language: "Markdown",
   },
   {
     name: "Google MCP Server",
     description:
       "Model Context Protocol server for Google Calendar and Google Tasks (read/write) using my published Google OAuth app; consumed by opencode.",
-    github: "https://github.com/garretpatten/google-mcp-server",
+    github: "https://github.com/excubatio/google-mcp-server",
     language: "TypeScript",
     relatedPath: "/contributions",
     relatedLabel: "Also on the Contributions page",
@@ -78,28 +78,28 @@ const projects = [
     name: "macOS Setup Scripts",
     description:
       "Bash automation to provision a development-ready Mac: Homebrew installs, macOS defaults, shell/terminal setup, and optional dotfiles—with separate install and config workflows and GitHub Actions CI.",
-    github: "https://github.com/garretpatten/macOS-setup-scripts",
+    github: "https://github.com/excubatio/macOS-setup-scripts",
     language: "Shell",
   },
   {
     name: "Quality Checks",
     description:
       "Reusable GitHub Actions for pull requests: opt-in linters on changed files (Prettier, markdownlint, yamllint, Ruff, and more) plus axe-core and Lighthouse accessibility audits.",
-    github: "https://github.com/garretpatten/quality-checks",
+    github: "https://github.com/excubatio/quality-checks",
     language: "Shell",
   },
   {
     name: "Security Guardrails",
     description:
       "Reusable GitHub Actions guardrails for pull requests: OpenGrep SAST, verified TruffleHog secrets, dependency review, and Trivy supply-chain checks — high signal, low noise.",
-    github: "https://github.com/garretpatten/security-guardrails",
+    github: "https://github.com/excubatio/security-guardrails",
     language: "YAML",
   },
   {
     name: "System Scripts",
     description:
       "Personal macOS/Linux automation: GitHub security reports, repository clone/sync utilities, Google Takeout export flattening, runtime package-manager settings, and tmux session management. Incubates small automation concepts until they graduate into their own repositories, replaced by submodules (backups graduated to backup-manager).",
-    github: "https://github.com/garretpatten/system-scripts",
+    github: "https://github.com/excubatio/system-scripts",
     language: "Shell",
     relatedPath: "/contributions",
     relatedLabel: "Also on the Contributions page",
@@ -108,7 +108,7 @@ const projects = [
     name: "Ubuntu Setup Scripts",
     description:
       "Bash automation to provision a development-ready Ubuntu desktop or home server: Apt installs, Ubuntu defaults, shell/terminal setup, dotfiles, and server extras (systemd timers, backups, Files Sync, OpenCode service)—with GitHub Actions CI.",
-    github: "https://github.com/garretpatten/ubuntu-setup-scripts",
+    github: "https://github.com/excubatio/ubuntu-setup-scripts",
     language: "Shell",
   },
 ];

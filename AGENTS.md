@@ -4,8 +4,8 @@ Personal portfolio site ([garretpatten.com](https://garretpatten.com)). Vue 3 + 
 
 ## Repository standards
 
-[garretpatten/github-standards](https://github.com/garretpatten/github-standards) is the
-**canonical source of truth** for how every `garretpatten` repository must be structured
+[excubatio/github-standards](https://github.com/excubatio/github-standards) is the
+**canonical source of truth** for how every `excubatio` repository must be structured
 and maintained: license, security policy, contributing, community files, README
 branding, CODEOWNERS, branch protection, pull requests, signed commits, Dependabot,
 dependency hygiene, secret hygiene, workflow permissions, action pinning, repository
@@ -13,9 +13,9 @@ metadata, CI and quality, and exceptions.
 
 - **Before starting any task**, read the current standards from the source of truth
   rather than from memory or a cached copy — they change over time. The standards index
-  is at <https://github.com/garretpatten/github-standards#standards-files>; fetch raw
+  is at <https://github.com/excubatio/github-standards#standards-files>; fetch raw
   files from
-  `https://raw.githubusercontent.com/garretpatten/github-standards/master/<standard>.md`
+  `https://raw.githubusercontent.com/excubatio/github-standards/master/<standard>.md`
   (via web fetch, `curl`, or `gh api`) and read every standard relevant to the task.
 - **While working**, apply the standards to every change: workflows, dependency files,
   community files, repository metadata, and commit practices must conform to the
@@ -25,7 +25,7 @@ metadata, CI and quality, and exceptions.
   summary. If an update would be large or ambiguous, propose it instead of applying it
   silently.
 - **Before finishing**, confirm the work satisfies the
-  [verification](https://github.com/garretpatten/github-standards/blob/master/verification.md)
+  [verification](https://github.com/excubatio/github-standards/blob/master/verification.md)
   standard and that local checks pass.
 - For a full compliance review, use the `github-audit` skill, which audits a repository
   against these standards and reports numbered findings.
@@ -99,7 +99,7 @@ PRs run the reusable **Security Checks** workflow (Semgrep, Trufflehog). Avoid i
 
 ## Pre-push lint checks
 
-PRs run the reusable [quality-checks](https://github.com/garretpatten/quality-checks) **Linters** workflow. Run the same checks locally before pushing to avoid unnecessary CI failures (this repo has no `lint:*` npm scripts; CI uses tool defaults):
+PRs run the reusable [quality-checks](https://github.com/excubatio/quality-checks) **Linters** workflow. Run the same checks locally before pushing to avoid unnecessary CI failures (this repo has no `lint:*` npm scripts; CI uses tool defaults):
 
 ```bash
 pip install yamllint                       # one-time setup

@@ -37,7 +37,7 @@ describe("ProjectCard", () => {
       props: {
         project: {
           ...baseProject,
-          github: "https://github.com/garretpatten/codeowners-enforcer",
+          github: "https://github.com/excubatio/codeowners-enforcer",
         },
       },
     });
@@ -58,16 +58,14 @@ describe("ProjectCard", () => {
       props: {
         project: {
           ...baseProject,
-          github: "https://github.com/garretpatten/repo",
+          github: "https://github.com/excubatio/repo",
         },
       },
     });
 
     const link = wrapper.find("article a");
     expect(link.exists()).toBe(true);
-    expect(link.attributes("href")).toBe(
-      "https://github.com/garretpatten/repo",
-    );
+    expect(link.attributes("href")).toBe("https://github.com/excubatio/repo");
     expect(link.attributes("target")).toBe("_blank");
     expect(link.attributes("rel")).toContain("noopener");
   });
@@ -104,7 +102,7 @@ describe("ProjectCard", () => {
   it("cross-references the contributions page when a related path is set", async () => {
     const wrapper = await renderCard({
       ...baseProject,
-      github: "https://github.com/garretpatten/repo",
+      github: "https://github.com/excubatio/repo",
       language: "TypeScript",
       relatedPath: "/contributions",
       relatedLabel: "Also on the Contributions page",

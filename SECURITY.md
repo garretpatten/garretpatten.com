@@ -19,4 +19,4 @@ If a vulnerability is accepted, updates will be given on meaningful status chang
 
 This repository is a static personal portfolio (Vue + Vite, hosted on Cloudflare Pages). It has no server-side application code or user accounts. Still report issues that affect visitors—XSS, dependency vulnerabilities, misconfigured redirects, leaked secrets in the build or repo, or similar.
 
-Do not commit secrets, credentials, or sensitive personal data. Pull requests run automated security checks (Semgrep, Trufflehog) via the [Security Guardrails](https://github.com/garretpatten/security-guardrails) workflow.
+Do not commit secrets, credentials, or sensitive personal data. Pull requests run automated security checks (Semgrep, Trufflehog) via the [Security Guardrails](https://github.com/excubatio/security-guardrails) workflow.

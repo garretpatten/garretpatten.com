@@ -46,8 +46,8 @@ const contributions = [
     verifier: "Xerj Corpus Hub · selected",
     description:
       "A module from my system-scripts repository, selected and pinned by the Hub as signed corpora that AI coding agents search as reference memory.",
-    primaryUrl: "https://hub.xerj.org/contributors/garretpatten",
-    secondaryUrl: "https://github.com/garretpatten/system-scripts",
+    primaryUrl: "https://hub.xerj.org/contributors/excubatio",
+    secondaryUrl: "https://github.com/excubatio/system-scripts",
     secondaryLabel: "system-scripts repository",
   },
   {
@@ -55,8 +55,8 @@ const contributions = [
     verifier: "M8ven Trust Index · verified publisher",
     description:
       "My Google Calendar and Tasks MCP server, listed on the M8ven Trust Index as a verified publisher — an independent catalog of MCP servers.",
-    primaryUrl: "https://m8ven.ai/mcp/garretpatten/google-mcp-server",
-    secondaryUrl: "https://github.com/garretpatten/google-mcp-server",
+    primaryUrl: "https://m8ven.ai/mcp/excubatio/google-mcp-server",
+    secondaryUrl: "https://github.com/excubatio/google-mcp-server",
     secondaryLabel: "google-mcp-server repository",
   },
 ];

@@ -66,8 +66,8 @@ describe("ContributionsView", () => {
     const rows = wrapper.findAll("ol > li");
     const artifacts = [
       "https://github.com/semgrep/semgrep-rules/pull/3085",
-      "https://hub.xerj.org/contributors/garretpatten",
-      "https://m8ven.ai/mcp/garretpatten/google-mcp-server",
+      "https://hub.xerj.org/contributors/excubatio",
+      "https://m8ven.ai/mcp/excubatio/google-mcp-server",
     ];
 
     artifacts.forEach((url, index) => {
@@ -85,10 +85,8 @@ describe("ContributionsView", () => {
     const wrapper = mount(ContributionsView);
 
     const hrefs = wrapper.findAll("a").map((link) => link.attributes("href"));
-    expect(hrefs).toContain("https://github.com/garretpatten/system-scripts");
-    expect(hrefs).toContain(
-      "https://github.com/garretpatten/google-mcp-server",
-    );
+    expect(hrefs).toContain("https://github.com/excubatio/system-scripts");
+    expect(hrefs).toContain("https://github.com/excubatio/google-mcp-server");
   });
 
   it("attributes the Semgrep contribution to the work GitHub account", () => {

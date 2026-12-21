@@ -80,7 +80,7 @@ describe("ContributionCard", () => {
   it("renders the secondary repository link when one is set", () => {
     const wrapper = mountCard({
       ...baseContribution,
-      secondaryUrl: "https://github.com/garretpatten/repo",
+      secondaryUrl: "https://github.com/excubatio/repo",
       secondaryLabel: "Source repository",
     });
 
@@ -89,7 +89,7 @@ describe("ContributionCard", () => {
 
     const secondary = links[1];
     expect(secondary.attributes("href")).toBe(
-      "https://github.com/garretpatten/repo",
+      "https://github.com/excubatio/repo",
     );
     expect(secondary.attributes("target")).toBe("_blank");
     expect(secondary.attributes("rel")).toContain("noreferrer");
