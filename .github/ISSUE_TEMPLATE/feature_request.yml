@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest improvements to content, tooling, or CI
+title: "[Enhancement]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        State **why**, constraints, and intended outcome.
+        Read **CONTRIBUTING.md** before submitting.
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What changes and intended outcome?
+    validations:
+      required: true
+
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      description: Design, performance, or accessibility constraints to respect.
